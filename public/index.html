@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="2xl:container mx-auto bg-black h-screen">
+        <div class="w-[90%] mx-auto">
+            <img class="h-[250px] mx-auto " id="bulb_on" src="https://ik.imagekit.io/dieihwjad/cat%20project/light.png">
+            <img class="h-[350px] mx-auto " id="cat_on" src="https://ik.imagekit.io/dieihwjad/cat%20project/cat.png">
+            <div class="bg-gray-600 w-fit mx-auto rounded-lg  p-5 space-y-2 ">
+                <h1 id="state" class=" text-center text-[25px] font-bold text-white">Switched On </h1>
+                <div class="flex items-center gap-3 ">
+                <button class="border py-2 px-6 bg-gray-400 rounded  hover:translate-y-1 " id="on">ON</button>
+                <button  class="border py-2 px-6  bg-red-700 rounded hover:translate-y-1" id="off">OFF</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <script>
+        var cat_on=document.getElementById("cat_on");
+        var bulb_on=document.getElementById("bulb_on");
+        var on=document.getElementById("on");
+        var off=document.getElementById("off");
+        var state=document.getElementById("state");
+
+        off.addEventListener("click", ()=>{
+            state.textContent="Switched OFF";
+             bulb_on.src="https://ik.imagekit.io/dieihwjad/cat%20project/off.png";
+            cat_on.src ="https://ik.imagekit.io/dieihwjad/cat%20project/eyes.png";
+           
+        })
+
+        on.addEventListener("click", ()=>{
+            state.textContent="Switched ON"
+            bulb_on.src="https://ik.imagekit.io/dieihwjad/cat%20project/light.png";
+            cat_on.src="https://ik.imagekit.io/dieihwjad/cat%20project/cat.png";
+
+        })
+      
+    </script>
+    
+</body>
+</html>
